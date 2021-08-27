@@ -1,6 +1,10 @@
 **ICP-1**
 This ICP is about the installation of Github Desktop and Webstorm IDE.
 ****
+**Github Account**
+
+Create Github account and Log into Github account and create repository.
+<img src="">
 
 **Steps**
 1. Create Jetbrains student account using school email.
