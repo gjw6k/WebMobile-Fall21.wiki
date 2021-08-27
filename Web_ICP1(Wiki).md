@@ -20,7 +20,8 @@ Create two folders in Github main repository a.Fall21-Mobile b.Fall21-Web
 <img src=""/>
 
 Goto Fall21-web directory and write a basic HTML code in Webstorm
-<img src="">
+
+<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Code_SS.png">
 
 
 
