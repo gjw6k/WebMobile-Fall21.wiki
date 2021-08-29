@@ -3,15 +3,20 @@ This ICP is about the installation of Github Desktop and Webstorm IDE.
 ****
 
 **Steps**
+**Installations**
+**1. Webstrom IDE**
 Create Jetbrains student account using school email.
-Install <a href="">Github Desktop</a> and <a href="">Webstorm IDE</a> into the local machine.
+
+Install <a href="">Webstorm IDE</a> into the local machine.
+
+
 
 <img src="">
 
 
 **Github Account**
 
-Create Github account and Log into Github account and create repository.
+Create Github account and Log into Github account and create a repository.
 
 <img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Creation_of_repository.png"/>
 
@@ -19,9 +24,28 @@ Create two folders in Github main repository a.Fall21-Mobile b.Fall21-Web
 
 <img src=""/>
 
-Goto Fall21-web directory and write a basic HTML code in Webstorm
+Clone this repository to the local machine.
+
+In Fall21-web directory, create two more folders named Source and Documentation.
+
+Add required screenshots of the ICPs to Documentation and sync it to remote repository.
+
+Create an HTMl file named index.html in Source folder and write basic HTML code in webstorm IDE and save to in index.html. 
 
 <img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Code_SS.png">
+
+Create a branch for repository name it as first branch and make the required changes and then make pull request.
+
+<img src="">
+
+Create an issue on repository and submit the issue.
+
+<img src="">
+
+Now sync the local repositories to the remote repository.
+
+Fork a repository by clicking on fork icon and that will be added to our account.
+<img src="">
 
 
 
