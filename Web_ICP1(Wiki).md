@@ -9,9 +9,7 @@ Create Jetbrains student account using school email.
 
 Install <a href="">Webstorm IDE</a> into the local machine.
 
-
-
-<img src="">
+<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Webstorm%20Installed.png">
 
 
 **Github Account**
@@ -22,13 +20,16 @@ Create Github account and Log into Github account and create a repository.
 
 Create two folders in Github main repository a.Fall21-Mobile b.Fall21-Web
 
-<img src=""/>
+<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/2%20folders.png"/>
 
 Clone this repository to the local machine.
 
 In Fall21-web directory, create two more folders named Source and Documentation.
 
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Folders.png)
+
 Add required screenshots of the ICPs to Documentation and sync it to remote repository.
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Documentation.png)
 
 Create an HTMl file named index.html in Source folder and write basic HTML code in webstorm IDE and save to in index.html. 
 
