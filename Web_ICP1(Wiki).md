@@ -67,6 +67,11 @@ Create an **HTML file named index.html** in Source folder and write basic HTML c
 
 Now sync the local repositories to the remote repository.
 
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/remote.png)
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/github%20desktop%20.png)
+
+
 **5. Fork a repository by clicking on fork icon and that will be added to our account.**
 <img src="">
 
