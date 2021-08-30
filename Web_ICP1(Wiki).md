@@ -2,9 +2,8 @@
 This ICP is about the installation of Github Desktop and Webstorm IDE.
 ****
 
-**Steps**
-
 **Installations**
+****
 
 **1. Webstrom IDE**
 
