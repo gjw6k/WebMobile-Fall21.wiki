@@ -46,6 +46,8 @@ Create an **HTML file named index.html** in Source folder and write basic HTML c
 
 <img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/Code_SS.png">
 
+**HTML page**
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/output.png)
 
 **3. Create a branch for repository name it as First Branch and make the required changes and then make pull request.**
 
