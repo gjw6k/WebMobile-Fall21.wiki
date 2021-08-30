@@ -73,7 +73,10 @@ Now sync the local repositories to the remote repository.
 
 
 **5. Fork a repository by clicking on fork icon and that will be added to our account.**
-<img src="">
+
+<img src="https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/angula.png">
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP1/Documentation/fork.png)
 
 
 
