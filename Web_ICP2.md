@@ -42,7 +42,8 @@ In this, we need to add
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP2/Documentation/Task2%20Output.png)
 
 **Code Link**
-HTMl-**https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP2/Source/Task2/index.html**
+
+HTML- **https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP2/Source/Task2/index.html**
 
 CSS- **https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP2/Source/Task2/style.css**
 
