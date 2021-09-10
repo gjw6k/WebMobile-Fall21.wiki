@@ -1,5 +1,8 @@
 **Web_ICP2(Wiki)**
 ****
+**Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2c16184e-8d5a-4f34-ac8a-ad9700f6e280 **
+
+
 In this ICP2, there are 3 Tasks
 
 ****
