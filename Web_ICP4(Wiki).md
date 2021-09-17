@@ -62,5 +62,5 @@ Code Links:
 
 **JS1 - https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP4/Source/Task2/script.js**
 
-**JS2 - https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP4/Source/Task2/jquery.js **
+**JS2 - https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP4/Source/Task2/jquery.js**
 
