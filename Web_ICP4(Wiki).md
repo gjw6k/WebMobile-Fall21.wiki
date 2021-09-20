@@ -1,5 +1,7 @@
 Video Link: 
 
+Github Classroom Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP4-gjw6k
+
 In this ICP, there are 2 tasks to be done. 
 
 ***
@@ -52,7 +54,7 @@ Creating a webpage that allows the user to search for a GitHub User which makes 
 
 When I enter the profile id of the person it will retrieve the following information of the profile.
 
-![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP4/Documentation/git%20JS.png)
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP4/Documentation/git%20wp.png)
 
 Code Links: 
 
