@@ -1,6 +1,6 @@
-Video Link: 
+**Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=85a61efc-abef-4920-9fc8-ada9001f3360**
 
-Github Classroom Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP4-gjw6k
+**Github Classroom Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP4-gjw6k**
 
 In this ICP, there are 2 tasks to be done. 
 
