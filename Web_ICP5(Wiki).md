@@ -1,8 +1,8 @@
 **Welcome to Web Programming ICP5**
 
-**Github Classroom Link:**
+**Github Classroom Link:https://github.com/UMKC-APL-WebMobileProgramming/ICP5-gjw6k**
 
-**Video Link:**
+**Video Link:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3e6d927a-bcd7-4bdc-9a87-adb000b1c806**
 
 **In these we are given two tasks, i.ToDo list and ii. Countdown Timer**
 
