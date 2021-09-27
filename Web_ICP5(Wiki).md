@@ -8,11 +8,11 @@
 
 ****
 
-** Task-1 To-do application:**
+**Task-1 To-do application:**
 
 We have to develop a todo list application
 
-** Task2: Count down timer:**
+**Task2: Count down timer:**
 
 We have to develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of the Countdown Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event. 
 
