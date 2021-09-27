@@ -4,19 +4,22 @@
 
 **Video Link:**
 
-**In these we are given two tasks, i.ToDo list and ii. Countdown Timer
+**In these we are given two tasks, i.ToDo list and ii. Countdown Timer**
 
 ****
 
 ** Task-1 To-do application:**
+
 We have to develop a todo list application
 
 ** Task2: Count down timer:**
+
 We have to develop a basic countdown timer application using Angular (not AngularJS)elements which are discussed and used in Use Case. The objective of the Countdown Timer is to provide a continuously decrementing display of the months, days, hours, minutes, and seconds to a user-entered event. 
 
 If possible, combine both the To-do and Countdown Timer in a single application.
 
-Source Code:
+**Source Code:**
+
 Initially, I have installed node.js and angular as mentioned then I have created a new project named ICP 5 and created a new component 'items' using the 'ng generator component ' and added the component created to the root using the selector of the component. I have combined both the applications and built them as a single application and below is the source code for it.
 
 
