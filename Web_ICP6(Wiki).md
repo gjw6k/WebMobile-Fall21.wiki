@@ -2,7 +2,7 @@
 
 **Github Link:https://github.com/UMKC-APL-WebMobileProgramming/ICP6-gjw6k**
 
-**Video Link:**
+**Video Link:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f5fd27f1-f67c-448e-90f0-adb7007e3de4**
 
 In this ICP, we need to do 2 tasks
 
@@ -30,6 +30,7 @@ Application will open browser to http://localhost:4200/ where you can view page
 
 
 **Task 1**
+
 1.Create another application in Angular using EDAMAM API to search and display recipes
 
 2.UI displays recipes name, serving size, calories, diet type, and list of ingredients.
