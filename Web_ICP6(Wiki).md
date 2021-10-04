@@ -14,17 +14,20 @@ Sign-up an account to use API (https://foursquare.com/developers/apps)
 
 Use the client id and client secret for the API request that you make.
 
+
 **EDAMAM API**
 
 Sign-up an account to use API (https://developer.edamam.com/edamam-docs-recipe-api)
 
 Use the App id and App Keys for the API request that you make.
 
+
 **Use Recipe Search API**
 
 To run application, navigate through source folder in command prompt and run ng-serve
 
 Application will open browser to http://localhost:4200/ where you can view page
+
 
 **Task 1**
 1.Create another application in Angular using EDAMAM API to search and display recipes
@@ -38,21 +41,32 @@ Application will open browser to http://localhost:4200/ where you can view page
 
 2.UI displays restaurant name, location and link to map.
 
+
 **Screenshot**
 
 **HTML Code**
 
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP6/Documentation/htmlcode.png)
+
 **Typescript Component**
 
-**App Routing Module**
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP6/Documentation/componentcode.png)
+
 **Main Home Page**
 
-Recipe Search page where you can enter the recipe and view it's content
+Recipe Search page where you can enter the recipe and view it's content.
 
-Search without giving any specific place gives result of recipes only
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP6/Documentation/homepage.png)
 
-Recipes include name, serving, calories, diet type, and list of ingredients
+
+Search without giving any specific place gives result of recipes only.
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP6/Documentation/withoutcity.png)
 
 Search for recipe along with location gives you results of recipes and restaurants where you can dine-in.
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP6/Documentation/withcity.png)
  
-If you click on map icon, you will be given direction to that location
+If you click on map icon, you will be given direction to that location.
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Web/ICP6/Documentation/map.png)
