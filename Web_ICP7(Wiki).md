@@ -2,7 +2,7 @@
 
 **Github Link:https://github.com/UMKC-APL-WebMobileProgramming/ICP7-gjw6k**
 
-**Video Link:**
+**Video Link:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2ee1feb3-6565-46dc-ac08-adbe00ab52c0**
 
 **WikiLink:https://github.com/gjw6k/WebMobile-Fall21/wiki/Web_ICP7(Wiki)**
 
