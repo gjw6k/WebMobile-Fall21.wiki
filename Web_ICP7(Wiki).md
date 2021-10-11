@@ -15,7 +15,7 @@ In this ICP, we need to perform two tasks adding UPDATE and DELETE functionaliti
 Here, we need to install the latest version of MongoDB and connect it to the database using MongoDB compass. We can check out our database in MongoDB compass.
 
 * For running the application we need to navigate to the src file in the command prompt.
-* Install the node modules by **npm install**]
+* Install the node modules by **npm install**
 * Start the MongoDB server in command prompt using **brew start mongodb-community**
 * Now the application will open in localhost:3000 
 
