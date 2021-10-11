@@ -1,10 +1,10 @@
 **Welcome to ICP7**
 
-**Github Link:**
+**Github Link:https://github.com/UMKC-APL-WebMobileProgramming/ICP7-gjw6k**
 
 **Video Link:**
 
-**WikiLink:**
+**WikiLink:https://github.com/gjw6k/WebMobile-Fall21/wiki/Web_ICP7(Wiki)**
 
 ****
 
