@@ -4,9 +4,9 @@
 
 **Github Link:** 
 
-**Video Link:**
+**Video Link:** 
 
-**Wiki Link:**
+**Wiki Link:** https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile_ICP8-(Wiki)
 
 ***
 
