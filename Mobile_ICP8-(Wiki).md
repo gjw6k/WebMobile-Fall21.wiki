@@ -14,7 +14,7 @@ Introduction to mobile development using Android Studio
 
 Install Android Studio https://developer.android.com/studio/index.html
 
-Install Java Development Kit (JDK) http://java.oracle.com/
+
 
 ***
 
