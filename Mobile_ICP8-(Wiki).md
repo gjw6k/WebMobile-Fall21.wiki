@@ -46,6 +46,8 @@ Create a simple login application that allows the user to login and logout
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_8/Documentation/Screen%20Shot%202021-10-21%20at%208.39.48%20PM.png)
 
+***Output:***
+
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_8/Documentation/Screen%20Shot%202021-10-21%20at%208.40.10%20PM.png)
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_8/Documentation/Screen%20Shot%202021-10-21%20at%208.40.10%20PM.png)
