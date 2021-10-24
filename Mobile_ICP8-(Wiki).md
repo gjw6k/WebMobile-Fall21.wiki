@@ -2,9 +2,9 @@
 
 **ICP Group:** 31
 
-**Github Link:** 
+**Github Link:https://github.com/UMKC-APL-WebMobileProgramming/ICP8-gjw6k** 
 
-**Video Link:** 
+**Video Link:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=17984fa2-46ee-4c46-885f-adcb00e7c457** 
 
 **Wiki Link:** https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile_ICP8-(Wiki)
 
