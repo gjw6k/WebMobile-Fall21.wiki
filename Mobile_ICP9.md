@@ -1,22 +1,22 @@
-# WIKI FOR ICP 8
-****
+# WIKI FOR ICP 9
+
 * ICP Group 31
 * Name : Jayanth Golla
 * Email : gjw6k@umsystem.edu
 
 # My partner
-****
+
 * Partner Name : Apurva Thungathurthy
-* Partner Email: @umsystem.edu
+* Partner Email: atn92@umsystem.edu
 * Partner Repository:
 
 # My Report ,Source code and video links :
-****
+
 * Github Link: PRIVATE REPO
 
 * Video Link: VIDEO LINK
 
-* Wiki Link: WIKI PAGE FOR ICP 09
+* Wiki Link: https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile_ICP9
 
 
 # Developing Pizza Ordering Application for android
