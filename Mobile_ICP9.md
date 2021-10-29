@@ -1,0 +1,66 @@
+# WIKI FOR ICP 8
+****
+* ICP Group 31
+* Name : Jayanth Golla
+* Email : gjw6k@umsystem.edu
+
+# My partner
+****
+* Partner Name : Apurva Thungathurthy
+* Partner Email: @umsystem.edu
+* Partner Repository:
+
+# My Report ,Source code and video links :
+****
+* Github Link: PRIVATE REPO
+
+* Video Link: VIDEO LINK
+
+* Wiki Link: WIKI PAGE FOR ICP 09
+
+
+# Developing Pizza Ordering Application for android
+
+For Creating an App we can use Android Studio
+
+* Install Android Studio https://developer.android.com/studio/index.html
+* Install Java Development Kit (JDK) http://java.oracle.com/
+
+# Task-01
+
+* Create an application(Get Pizza App)
+* Create an order page with checkboxes for toppings.
+* Add Increment and Decrement buttons for changing the quantity.
+* Create Summary button on Order Page.
+* When clicked on the 'Summary' button, the summary should display in a new activity in a List View.
+* It also has Place Order and Go To Order buttons.
+* When clicked on the 'Go To Order' button, the screen should navigate back to the order(Main) Screen(MainActivity).
+* When clicked on the 'Place Order' button, it will send an email with the summary of the order.
+
+## We have followed the steps in the lesson plan and source code for completing the ICP.
+
+Following Code Snippets will explain clearly.
+## Code Snippets:
+1. The following snippets shows enabling the Internet permission in AndroidManifest.xml file and it also contains link to the Order Screen Page(MainActivity) and Summary(SecondActivity).
+
+2. The following Code Snippet refers to MainActivity.java, which contains the logic i.e., Reading User Name, Adding Toppings(Checkboxes), and when we clicked on a Summary button it navigates to the Summary page.
+
+3. Following Code Snippets refers to the NewActivity.java, which contains the logic of the second page which will be navigated by user when clicked on Summary button. It has logic for listing the order summary, placing an order and sending an Email with order summary.
+
+4. Following code snippet displays the layout design of the main page(Order Page). As this task belongs to order activity, we will have an option to select the "Empty Activity" page layout while creating new application. Here, we can add and edit all the properties of the html components like button, textbox, textfield, checkboxes in the layout. However, there will be avaliable only few default page layouts which are generally used in android applications.
+
+5. Following page is related to "new_activity" page where we have setup for viewing the List of Order and buttons for Placing an Order(Which redirects it for sending an Email with Order Summary) and Go To Order(which navigates to it the main screen i.e., Order Page).
+
+## Output Screens of Mobile Application
+
+1. The below image displays the Icon of our Get Pizza App.
+
+2. Following image displays the Main Screen(Order Page) of an Application(Get Pizza).
+
+3. Following image displays how the user can add toppings(checkboxes).
+
+4. Following image displays the Summary Screen with ListView and Place Order and Go To Order buttons.
+
+5. Following image displays the Email which contains order summary when clicked on Place Order button.
+
+6. Following images displays the Order Page which is redirected when user clicked on Go To Order button.
