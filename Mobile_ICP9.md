@@ -43,24 +43,47 @@ Following Code Snippets will explain clearly.
 ## Code Snippets:
 1. The following snippets shows enabling the Internet permission in AndroidManifest.xml file and it also contains link to the Order Screen Page(MainActivity) and Summary(SecondActivity).
 
-2. The following Code Snippet refers to MainActivity.java, which contains the logic i.e., Reading User Name, Adding Toppings(Checkboxes), and when we clicked on a Summary button it navigates to the Summary page.
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.14.33%20PM.png)
 
-3. Following Code Snippets refers to the NewActivity.java, which contains the logic of the second page which will be navigated by user when clicked on Summary button. It has logic for listing the order summary, placing an order and sending an Email with order summary.
+2. The following Code Snippet refers to MainActivity.java, which contains the logic i.e., Reading User Name, Adding Toppings(Checkboxes), and when we clicked on a Summary button it navigates to the Summary page.
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.16.10%20PM.png)
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.16.36%20PM.png)
+
+3. Following Code Snippets refers to the SumActivity.java, which contains the logic of the second page which will be navigated by user when clicked on Summary button. It has logic for listing the order summary, placing an order and sending an Email with order summary.
+
+
 
 4. Following code snippet displays the layout design of the main page(Order Page). As this task belongs to order activity, we will have an option to select the "Empty Activity" page layout while creating new application. Here, we can add and edit all the properties of the html components like button, textbox, textfield, checkboxes in the layout. However, there will be avaliable only few default page layouts which are generally used in android applications.
 
-5. Following page is related to "new_activity" page where we have setup for viewing the List of Order and buttons for Placing an Order(Which redirects it for sending an Email with Order Summary) and Go To Order(which navigates to it the main screen i.e., Order Page).
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.17.11%20PM.png)
+
+5. Following page is related to "activity_summary" page where we have setup for viewing the List of Order and buttons for Placing an Order(Which redirects it for sending an Email with Order Summary) and Go To Order(which navigates to it the main screen i.e., Order Page).
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.17.37%20PM.png)
 
 ## Output Screens of Mobile Application
 
 1. The below image displays the Icon of our Get Pizza App.
 
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.21.04%20PM.png)
+
 2. Following image displays the Main Screen(Order Page) of an Application(Get Pizza).
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.21.18%20PM.png)
 
 3. Following image displays how the user can add toppings(checkboxes).
 
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.21.47%20PM.png)
+
 4. Following image displays the Summary Screen with ListView and Place Order and Go To Order buttons.
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.22.08%20PM.png)
 
 5. Following image displays the Email which contains order summary when clicked on Place Order button.
 
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.22.59%20PM.png)
+
 6. Following images displays the Order Page which is redirected when user clicked on Go To Order button.
+
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-29%20at%201.23.38%20PM.png)
