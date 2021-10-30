@@ -12,7 +12,7 @@
 
 # My Report ,Source code and video links :
 
-* Github Link: https://github.com/gjw6k/WebMobile-Fall21/tree/main/Fall21-Mobile/ICP_9
+* Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP9-gjw6k
 
 * Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6ecce13b-7258-4f86-9957-add1009ef1df
 
