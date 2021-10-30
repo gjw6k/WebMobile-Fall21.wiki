@@ -52,7 +52,7 @@ Following Code Snippets will explain clearly.
 
 3. Following Code Snippets refers to the SumActivity.java, which contains the logic of the second page which will be navigated by user when clicked on Summary button. It has logic for listing the order summary, placing an order and sending an Email with order summary.
 
-
+![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_9/Documentation/Screen%20Shot%202021-10-30%20at%204.31.01%20AM.png)
 
 4. Following code snippet displays the layout design of the main page(Order Page). As this task belongs to order activity, we will have an option to select the "Empty Activity" page layout while creating new application. Here, we can add and edit all the properties of the html components like button, textbox, textfield, checkboxes in the layout. However, there will be avaliable only few default page layouts which are generally used in android applications.
 
