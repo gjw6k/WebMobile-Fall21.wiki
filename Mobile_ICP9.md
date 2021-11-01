@@ -8,7 +8,7 @@
 
 * Partner Name : Apurva Thungathurthy
 * Partner Email: atn92@umsystem.edu
-* Partner Repository:
+* Partner Repository: https://github.com/UMKC-APL-WebMobileProgramming/ICP9-athungathurthy
 
 # My Report ,Source code and video links :
 
