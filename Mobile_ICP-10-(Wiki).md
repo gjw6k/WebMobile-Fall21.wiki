@@ -16,7 +16,7 @@
 
 * Video Link: 
 
-* Wiki Link: https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile-ICP-10-(Wiki)
+* Wiki Link: https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile_ICP-10-(Wiki)
 
 ***
 
