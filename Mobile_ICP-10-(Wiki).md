@@ -14,7 +14,7 @@
 
 * Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-gjw6k
 
-* Video Link: 
+* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8ebe63c1-0e16-4e8a-9985-adda00334ffa
 
 * Wiki Link: https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile_ICP-10-(Wiki)
 
