@@ -12,11 +12,11 @@
 
 # My Report, Source code and video links :
 
-* Github Link: 
+* Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP10-gjw6k
 
 * Video Link: 
 
-* Wiki Link: 
+* Wiki Link: https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile-ICP-10-(Wiki)
 
 ***
 
