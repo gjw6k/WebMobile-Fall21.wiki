@@ -48,16 +48,17 @@ API endpoint: https://earthquake.usgs.gov/fdsnws/event/1/
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_10/Documentation/Screen%20Shot%202021-11-07%20at%204.08.53%20PM.png)
 
-**Create a new intent to view the earthquake URI. Send the intent to launch a new activity.**
+**Create a new intent to view the earthquake URI. Send the intent to launch a new activity which refers to *TODO4***
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_10/Documentation/Screen%20Shot%202021-11-07%20at%204.08.36%20PM.png)
 
-**Adding internet permission to the application to get the data from remote api.**
+**Adding internet permission and the Fine location to the application to get the data from remote api in AndroidManifest.xml file**
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_10/Documentation/Screen%20Shot%202021-11-07%20at%204.09.19%20PM.png)
 
 **Outputs:**
-
+**1.The following image refers to the list of EarthQuakes in the MainScreen.**
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_10/Documentation/Screen%20Shot%202021-11-07%20at%204.10.02%20PM.png)
 
+**2. When you click on any Earthquake in the list it redirects to USGS webpage in other screen(NewActivity), which contains more information about the Earthquake.**
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_10/Documentation/Screen%20Shot%202021-11-07%20at%204.10.15%20PM.png)
