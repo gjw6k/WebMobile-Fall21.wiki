@@ -16,4 +16,4 @@
 
 * Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a6e59d0e-2a7b-4687-9861-adef00af9289
 
-* Wiki Link: https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile_ICP-13(Wiki)
+* Wiki Link: https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile_ICP-13 (Wiki)
