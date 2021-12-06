@@ -22,9 +22,10 @@
 
 **This ICP is about understanding the Speech to Text and Text to Speech Application.**
 
-#Source Code
+# Source Code
 
 The source of code of the Speech to Text application is shown below screenshots, most part of the code is provided by Professor, where I utilized it and made the necessary changes to complete the application. It has all of the necessary features. When the app is launched, the *onInIt()(intialization)* function displays hello, while the *startvoiceinput* function displays the Google Speech-to-text prompt and begins recognizing the voice, and the last function is to display the text on the screen.
+
 
 **The below is MainActivity.java where the necessary changes have been made.**
 
@@ -44,7 +45,7 @@ The source of code of the Speech to Text application is shown below screenshots,
 
 # Approach
 
-*Using the layout given in the second use case speech to text.
+* Using the layout given in the second use case speech to text.
 
 * As soon as the app opens, it should say hello.
 
