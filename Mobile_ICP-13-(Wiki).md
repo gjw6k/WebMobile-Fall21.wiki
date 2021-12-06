@@ -26,7 +26,7 @@
 
 The source of code of the Speech to Text application is shown below screenshots, most part of the code is provided by Professor, where I utilized it and made the necessary changes to complete the application. It has all of the necessary features. When the app is launched, the *onInIt()(intialization)* function displays hello, while the *startvoiceinput* function displays the Google Speech-to-text prompt and begins recognizing the voice, and the last function is to display the text on the screen.
 
-* The below is MainActivity.java where the necessary changes have been made.
+**The below is MainActivity.java where the necessary changes have been made.**
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_13/Documentation/m1.png)
 
@@ -50,13 +50,13 @@ The source of code of the Speech to Text application is shown below screenshots,
 
 * The user clicks on the mic button to say hello.
 
-*Once the user said hello the app should speak “what is your name”.
+* Once the user said hello the app should speak “what is your name”.
 
-*Then the user clicks on the mic button to say, “My name is” + name.
+* Then the user clicks on the mic button to say, “My name is” + name.
 
-*Extract the name of the user and then save it as editor level.
+* Extract the name of the user and then save it as editor level.
 
-#Output
+# Output
 
 **The below is the Mainpage of the application where the assistant says "hello" and it also contains a mic button where the user can use it.
 
