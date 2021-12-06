@@ -14,7 +14,7 @@
 
 * Github Link: https://github.com/UMKC-APL-WebMobileProgramming/ICP13-gjw6k
 
-* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a6e59d0e-2a7b-4687-9861-adef00af9289
+* Video Link: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6355295d-1a72-4481-8a1f-adf600a269f3
 
 * Wiki Link: https://github.com/gjw6k/WebMobile-Fall21/wiki/Mobile_ICP-13-(Wiki)
 
