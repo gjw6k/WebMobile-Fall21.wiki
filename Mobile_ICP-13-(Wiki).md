@@ -59,7 +59,7 @@ The source of code of the Speech to Text application is shown below screenshots,
 
 # Output
 
-**The below is the Mainpage of the application where the assistant says "hello" and it also contains a mic button where the user can use it.
+**The below is the Mainpage of the application where the assistant says "hello" and it also contains a mic button where the user can use it.**
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_13/Documentation/1.png)
 
