@@ -45,7 +45,7 @@ Ojective of the ICP :
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/4.png)
 
-## Creating Event : 
+**Creating Event :**
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/5.png)
 
@@ -53,7 +53,7 @@ Ojective of the ICP :
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/6.png)
 
-## Generating Signed APK for Source Code : 
+**Generating Signed APK for Source Code :**
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/7.png)
 
@@ -66,6 +66,6 @@ Ojective of the ICP :
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/10.png)
 
-## APK Release : 
+**APK Release :** 
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/11.png)
