@@ -28,7 +28,7 @@ Ojective of the ICP :
 
 * Create a calendar event.
 
-* Generate signed APK for the source code
+* Generate signed APK for the source code.
 
 ## Snippets :  
  Adding required code i.e (function) for the generating calendar view for the application.
@@ -37,11 +37,11 @@ Ojective of the ICP :
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/2.png)
 
-## Calendar View : 
+**Main Screen which contains Calendar.
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/3.png)
 
-## Displaying Dates when user clicks : 
+**Selecting a date for creating an event.
 
 ![](https://github.com/gjw6k/WebMobile-Fall21/blob/main/Fall21-Mobile/ICP_14/Documentation/4.png)
 
